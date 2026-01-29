@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>View Paste</title>
+        <link rel="stylesheet" href="/style.css" />
+    </head>
+    <body>
+        <h1>Paste</h1>
+
+        <button onclick="copyPaste()">Copy</button>
+
+        <pre id="paste-content"><%= paste.content %></pre>
+
+        <script>
+            function copyPaste() {
+                const text = document.getElementById("paste-content").innerText;
+                navigator.clipboard.writeText(text);
+                alert("Copied!");
+            }
+        </script>
+    </body>
+</html>

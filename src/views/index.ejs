@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Pastebin Lite</title>
+        <link rel="stylesheet" href="/style.css" />
+    </head>
+    <body>
+        <h1>Pastebin Lite</h1>
+
+        <form action="/paste" method="POST">
+            <textarea
+                name="content"
+                placeholder="Paste your code here..."
+                required
+            ></textarea>
+
+            <select name="syntax">
+                <option value="text">Text</option>
+                <option value="javascript">JavaScript</option>
+                <option value="java">Java</option>
+                <option value="python">Python</option>
+            </select>
+
+            <select name="visibility">
+                <option value="public">Public</option>
+                <option value="unlisted">Unlisted</option>
+            </select>
+
+            <button type="submit">Create Paste</button>
+        </form>
+    </body>
+</html>
